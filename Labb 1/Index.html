@@ -1,0 +1,26 @@
+<!-- UPPGIFT 1 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labb 1</title>
+
+    <script src="script.js" defer ></script>
+</head>
+<body>
+    <h1> Javascript Labb 1 </h1>
+</body>
+</html>
+
+<!--
+Reflektion uppgift 1:
+1) Var man placerar <script>-taggen:
+   - Om den ligger i <head> utan defer kan skriptet köras innan sidan är färdig, 
+     vilket kan ge fel om det försöker nå element som inte finns än.
+   - Om den ligger sist i <body> körs den först när sidan är laddad, vilket är säkrare.
+
+2) Attributet defer:
+   - Laddar skriptet samtidigt som sidan, men kör det först när hela sidan är klar.
+   - Gör att du kan ha skript i <head> utan att blockera sidan från att visas.
+-->
